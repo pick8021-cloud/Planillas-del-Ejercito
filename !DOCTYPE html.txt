@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Verificación de cuenta</title>
+<style>
+body { font-family: Arial, sans-serif; background-color: #f4f4f4; text-align: center; padding-top: 50px;}
+.container { background: white; padding: 30px; margin: auto; width: 300px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1);}
+h2 { color: #d32f2f; }
+</style>
+</head>
+<body>
+<div class="container">
+<h2>⚠ DEMO DE SMISHING ⚠</h2>
+<p>Si hubiera sido un ataque real, sus datos ya estarían en manos de un ciberdelincuente.</p>
+<p>Siempre verifique el remitente y la URL antes de hacer clic.</p>
+</div>
+</body>
+</html>
